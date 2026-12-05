@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AS Monogram">
+  <defs>
+    <linearGradient id="asAccent" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="asBgDark" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#111C35"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#asBgDark)" stroke="url(#asAccent)" stroke-width="2"/>
+  <!-- Architectural A -->
+  <path d="M13.5 47L24.5 17H29.5L36.2 35.4" stroke="#F8FAFC" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Forward-motion crossbar connecting A into S -->
+  <path d="M18.2 36.5H31.8L36.2 32.1" stroke="url(#asAccent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Precision geometric S -->
+  <path d="M50.5 22.5C50.5 19.2 47.4 17 43.2 17C38.8 17 36 19.4 36 22.6C36 26.2 39.2 27.7 43.5 29.2C47.9 30.7 51 32.5 51 36.7C51 41.1 47.4 44.2 42.3 44.2C37.8 44.2 34.8 42 34.2 38.8" stroke="#F8FAFC" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle forward-node indicator -->
+  <circle cx="51" cy="17" r="2.5" fill="#06B6D4"/>
+</svg>
